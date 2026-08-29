@@ -2,6 +2,13 @@
 
 GreenBuild-Xankəndi peyk görüntüsü və rəsmi şəhər məlumatları əsasında tikinti üçün seçilən sahənin ilkin yoxlanmasına kömək edən açıq və təkrarlana bilən analiz sistemidir. Sistem xəritə, statistika və qərarın səbəblərini hazırlayır; yekun hüquqi və mühəndis qərarı isə səlahiyyətli ekspertlər tərəfindən verilir.
 
+## Hansı fayl əsasdır?
+
+- Lokal təhvil paketində təqdim ediləcək əsas sənəd: `GreenBuild_Xankendi_Tehvil_2026.docx`.
+- İşlək mənbə kodu: `app/`, `greenbuild_xankendi/`, `configs/`, `scripts/` və `tests/` qovluqları.
+- Real nəticələrin yığcam çıxışları: `reports/` qovluğu.
+- Orijinal peyk TIFF-i və böyük törəmə rasterlər paylaşma paketinə daxil edilmir; istifadəçi onları öz kompüterində saxlayıb pipeline-a fayl yolu verir.
+
 ## Layihə nə edir?
 
 1. GeoTIFF faylının ölçüsünü, koordinat sistemini, piksel ölçüsünü, boş sahələrini və rəqəmsal izini yoxlayır.
@@ -23,7 +30,7 @@ GreenBuild-Xankəndi peyk görüntüsü və rəsmi şəhər məlumatları əsas�
 | Etibarlı piksel | 261 691 911; 100% |
 | Fayl SHA-256 | `056129923dad05900fd3d60fba52f0804c37cdaddf6dc44812161b029ddd7670` |
 | Analiz | 7 spektral qrup və əminlik rasteri |
-| Test | bütün avtomatik testlər uğurlu |
+| Test | 12/12 avtomatik test uğurlu |
 
 Qrup payları müvafiq olaraq 9,233979%; 26,761637%; 9,666045%; 10,181717%; 17,709086%; 16,318707% və 10,128829%-dir. Cəmi 100%-dir.
 
