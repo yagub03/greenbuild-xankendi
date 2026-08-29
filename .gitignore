@@ -1,0 +1,40 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large or licensed geospatial data
+data/raw/
+data/derived/
+derived/
+*.tif
+*.tiff
+*.jp2
+*.vrt
+*.aux.xml
+
+# Submission and local QA artifacts
+*.docx
+*.pdf
+docx_qa/
+CODEX_XANKENDI_MASTER_TASK.md
+
+# Pixel-derived preview/maps stay local until publishing rights are confirmed
+reports/
+docs/GITHUB_UPLOAD_CHECKLIST.md
+
+# Temporary files
+*.tmp
+*.log

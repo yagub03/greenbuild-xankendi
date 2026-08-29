@@ -1,0 +1,29 @@
+project:
+  name: GreenBuild-Xankendi
+  city: Xankəndi
+  decision_classes: [NO_DATA, UNSUITABLE, CONDITIONAL, SUITABLE, REVIEW]
+
+thresholds:
+  dense_vegetation_ndvi: 0.45
+  vegetation_ndvi: 0.25
+  water_ndwi: 0.20
+  built_ndbi: 0.10
+  strong_green_loss: -0.18
+  steep_slope_deg: 12.0
+  low_confidence_margin: 0.08
+
+weights:
+  greenery_tree_loss: 0.25
+  legal_planning: 0.20
+  terrain_erosion_landslide: 0.15
+  current_land_cover: 0.10
+  hydrology_drainage: 0.10
+  heritage_protection: 0.10
+  access_infrastructure: 0.05
+  heat_ecology: 0.05
+
+rules:
+  legal_exclusion_overrides_score: true
+  dense_tree_cover_overrides_score: true
+  water_overrides_score: true
+  missing_official_layers_forces_review: true
