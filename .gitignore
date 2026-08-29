@@ -28,6 +28,9 @@ derived/
 # Submission and local QA artifacts
 *.docx
 *.pdf
+!submission/
+!submission/GreenBuild_Xankendi_Tehvil_2026.docx
+!submission/GreenBuild_Xankendi_Tehvil_2026.pdf
 docx_qa/
 CODEX_XANKENDI_MASTER_TASK.md
 

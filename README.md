@@ -4,7 +4,7 @@ GreenBuild-Xankəndi peyk görüntüsü və rəsmi şəhər məlumatları əsas�
 
 ## Hansı fayl əsasdır?
 
-- Lokal təhvil paketində təqdim ediləcək əsas sənəd: `GreenBuild_Xankendi_Tehvil_2026.docx`.
+- Təhvil ediləcək əsas sənədlər: `submission/GreenBuild_Xankendi_Tehvil_2026.docx` və onun eyni görünüşlü PDF versiyası.
 - İşlək mənbə kodu: `app/`, `greenbuild_xankendi/`, `configs/`, `scripts/` və `tests/` qovluqları.
 - Real nəticələrin yığcam çıxışları: `reports/` qovluğu.
 - Orijinal peyk TIFF-i və böyük törəmə rasterlər paylaşma paketinə daxil edilmir; istifadəçi onları öz kompüterində saxlayıb pipeline-a fayl yolu verir.
@@ -119,6 +119,7 @@ configs/        çəkilər və qaydalar
 docs/           metod, nəticələr və termin izahları
 scripts/        yoxlama və pipeline skriptləri
 tests/          avtomatik testlər
+submission/     yekun 5 səhifəlik DOCX və PDF təqdimat
 ```
 
 `greenbuild_xankendi/` qovluğu starter paketinin əvvəlki API-si ilə uyğunluq üçün saxlanılır. Yeni CLI və real pipeline `app/` paketindədir.
